@@ -1,5 +1,6 @@
 var destino = "";
-var area = "";
+var area = "A1:AD27";
+
 
 function carregarTecnica() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -163,7 +164,7 @@ function colarTecnica(){
 
   const criador = ss.getSheetByName("Criação de Técnicas");
 
-  const areaDestino = criador.getRange("A1:AD27");
+  const areaDestino = criador.getRange(area);
 
   const areaCriador = destino.getRange(area);
 
